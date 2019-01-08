@@ -1,1 +1,2 @@
-Welcome to the elevage-en-ligne wiki!
+Bonjour Mon nom est Malick KEBE.Mon oncle qui est un éleveur transporte de ville en ville ses moutons et   
+Ses poulets de chair pour les vendre et parfois il ne les vend pas m.Ceci a pour conséquence, une perte pour le transport, l'alimentation etc.Ainsi, pour lui résoudre ce problème, je pose comme solution la création d'un site web de vente en ligne nommé "Daralgui".
