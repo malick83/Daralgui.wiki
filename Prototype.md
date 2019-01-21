@@ -1,1 +1,1 @@
-![](![accueil](https://user-images.githubusercontent.com/45153624/51503395-afb93900-1dd2-11e9-8c5e-b2bab19c28ce.png))![Alt tag](https://user-images.githubusercontent.com/45153624/51503150-5dc3e380-1dd1-11e9-90a3-fe6ef3f668b3.png)
+![Alt tag](https://user-images.githubusercontent.com/45153624/51503150-5dc3e380-1dd1-11e9-90a3-fe6ef3f668b3.png)
