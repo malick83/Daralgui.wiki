@@ -1,1 +1,1 @@
-![](https://github.com/malick83/Daralgui/blob/master/Accueil.png)![Page d'accueil ](https://github.com/malick83/Daralgui)
+![Alt tag](https://user-images.githubusercontent.com/45153624/51503150-5dc3e380-1dd1-11e9-90a3-fe6ef3f668b3.png)
